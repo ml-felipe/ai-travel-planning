@@ -1,7 +1,5 @@
 # Travel recommendation and planning coursework
 
-Recovered UPC-FIB Artificial Intelligence exercises using two approaches to travel planning:
-
 - A CLIPS expert system profiles travelers, selects cities/lodging/visits/transport, constructs candidate itineraries, checks restrictions and ranks recommendations.
 - A PDDL domain models starting a trip, booking a stay, traveling and finishing, with numeric cost, duration and interest accumulators. Fourteen recovered problem instances cover different objectives and constraints.
 
